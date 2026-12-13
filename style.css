@@ -1,0 +1,24 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Trebuchet MS',Verdana,sans-serif;background:#f6ead2;color:#33261a}
+header{background:#7a1f1f;color:#f6ead2;padding:24px 5vw;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header svg{width:54px;height:54px}h1{margin:0;font-family:Georgia,serif;font-size:clamp(23px,4vw,37px)}
+.sub{letter-spacing:2px;font-size:11px;text-transform:uppercase;color:#f2c9a0;margin-top:5px}
+main{max-width:1120px;margin:auto;padding:20px 4vw 40px}
+.notice{background:#fff6dd;border:1px solid #d9a84e;padding:11px 15px;margin-bottom:16px;font-size:14px;line-height:1.55}
+.machine{background:#fffaf0;border:2px solid #7a1f1f;padding:20px;margin-bottom:16px}
+.yearrow{display:grid;grid-template-columns:auto 1fr 110px auto;gap:14px;align-items:center}@media(max-width:700px){.yearrow{grid-template-columns:1fr 100px}}
+#yearBig{font-family:Georgia,serif;font-size:52px;color:#7a1f1f;line-height:1}
+input[type=range]{width:100%;accent-color:#7a1f1f}
+input[type=number]{padding:10px;border:1px solid #b99b78;font:inherit;width:100%}
+button{cursor:pointer;border:1px solid #7a1f1f;background:#7a1f1f;color:#fff;padding:10px 16px;font:inherit;font-weight:700}
+button.ghost{background:transparent;color:#7a1f1f}button.small{padding:6px 11px;font-size:13px}
+.timeline{display:flex;gap:6px;flex-wrap:wrap;margin-top:15px}
+.timeline button{background:#efe0c2;color:#5a4028;border-color:#cbb287;font-weight:400;padding:7px 10px}
+.timeline button.active{background:#14666b;border-color:#14666b;color:#fff;font-weight:700}
+#msg{min-height:20px;color:#9c2b1d;font-size:13.5px;margin-top:8px}
+.era{display:grid;grid-template-columns:1fr 1.2fr;gap:16px}@media(max-width:820px){.era{grid-template-columns:1fr}}
+.card{background:#fffaf0;border:1px solid #ddc69c;padding:19px}h2{font-family:Georgia,serif;margin:0 0 8px;color:#7a1f1f}
+.fact{line-height:1.65}.tag{display:inline-block;background:#dceeed;color:#0d4f54;padding:3px 9px;border-radius:12px;font-size:12px;margin:0 5px 6px 0}
+.track{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;border-bottom:1px solid #ecd9ae;padding:12px 0}
+.track .meta{color:#7a6750;font-size:13px}.track.playing{background:#fdf0d2}
+#nowPlaying{font-weight:700;color:#14666b;min-height:22px;margin-top:10px}
+footer{text-align:center;padding:22px;border-top:1px solid #ddc69c}

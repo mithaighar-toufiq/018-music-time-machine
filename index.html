@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#018 Music Time Machine — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg viewBox="0 0 64 64" aria-label="Time machine logo"><circle cx="32" cy="34" r="24" fill="none" stroke="#f2c14e" stroke-width="4"/><path d="M32 20 V34 L43 41" fill="none" stroke="#f6ead2" stroke-width="4" stroke-linecap="round"/><path d="M22 6 h20" stroke="#f2c14e" stroke-width="5" stroke-linecap="round"/></svg>
+<div><h1>#018 &nbsp;Music Time Machine</h1><div class="sub">Intermediate &middot; Pick a year, hear its era</div></div>
+</header>
+<main>
+<div class="notice"><strong>SAMPLE CATALOGUE:</strong> Track titles below are fictional samples, and every “song” is a short melody <strong>generated live with WebAudio</strong> in an era-inspired style (tempo/scale/waveform). No real recordings, artists, or streaming are involved.</div>
+<section class="machine">
+<div class="yearrow">
+<div><div style="font-size:11px;letter-spacing:2px">DESTINATION YEAR</div><div id="yearBig">1975</div></div>
+<input id="yearRange" type="range" min="1950" max="2029" step="1" value="1975" aria-label="Year slider">
+<input id="yearInput" type="number" min="1950" max="2029" value="1975" aria-label="Year">
+<button id="goBtn">Travel</button>
+</div>
+<div id="msg" role="alert"></div>
+<div class="timeline" id="timeline"></div>
+</section>
+<section class="era">
+<div class="card"><h2 id="eraTitle"></h2><div id="eraTags"></div><p class="fact" id="eraFact"></p><p class="fact" id="eraSound"></p></div>
+<div class="card"><h2>Era playlist <span style="font-size:13px;color:#7a6750">(sample catalogue, generated tones)</span></h2>
+<div id="tracks"></div><div id="nowPlaying"></div>
+<button class="ghost small" id="stopBtn" style="margin-top:8px">Stop playback</button></div>
+</section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
